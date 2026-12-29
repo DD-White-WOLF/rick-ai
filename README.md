@@ -16,6 +16,8 @@ Streamlit and Ollama.
 - Ollama
 - Llama 3.2
 
+cd Rick-AI
+
 ## Installation
 
 Install Ollama, then run:
