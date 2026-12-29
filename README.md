@@ -25,6 +25,9 @@ pip install -r requirements.txt
 ollama pull llama3.2:1b
 python -m streamlit run app.py
 ```
+## Application Demo
+
+![Rick AI Screenshot](demo.png)
 
 ## Author
 Durniber Debnath
